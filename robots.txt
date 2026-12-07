@@ -1,1 +1,1 @@
-Sitemap: https://devlogs.lgnd.ai/sitemap.xml
+Sitemap: https://devlogs.legend.earth/sitemap.xml
