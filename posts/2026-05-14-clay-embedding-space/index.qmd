@@ -86,7 +86,7 @@ That depth is the point. ChipMatch asks one specific question: how close is cand
 
 ChipMatch shows you the surface of Clay's representation. The richer geometric work we do inside LGND — for production analysis that doesn't fit on a leaderboard — lets us pull that bundle apart: separate features from each other, isolate specific properties, and ask the embedding sharper, more focused questions than *how similar are these two scenes overall.*
 
-A taste of what surfaces under careful analysis: [ELLE](https://devlogs.lgnd.ai/posts/2026-03-01-self-aware-embeddings/), a recent post here, shows that Clay's embedding carries far more structured information than any overall-similarity comparison ever reveals. More on the geometric tools — and what they let us extract — in posts to come.
+A taste of what surfaces under careful analysis: [ELLE](https://devlogs.legend.earth/posts/2026-03-01-self-aware-embeddings/), a recent post here, shows that Clay's embedding carries far more structured information than any overall-similarity comparison ever reveals. More on the geometric tools — and what they let us extract — in posts to come.
 
 ## Play
 
