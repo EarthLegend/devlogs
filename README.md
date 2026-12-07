@@ -2,7 +2,7 @@
 
 Research notes and devlogs from [LGND AI](https://lgnd.ai/) and [Clay](https://www.madewithclay.org/) — open geospatial AI research on foundation models, embeddings, and remote sensing.
 
-Live at: **[devlogs.lgnd.ai](https://devlogs.lgnd.ai/)**
+Live at: **[devlogs.legend.earth](https://devlogs.legend.earth/)**
 
 ## Contributing
 
